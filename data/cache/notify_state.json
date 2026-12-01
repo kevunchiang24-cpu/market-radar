@@ -5,11 +5,14 @@
  },
  "macro_on": false,
  "stage": "擴張後期",
- "below": [
-  "台股"
- ],
+ "below": [],
  "gap_hy": false,
  "sent": [
+  "2026-12-01|tw|2820|cheap",
+  "2026-12-01|tw|1402|cheap",
+  "2026-12-01|tw|8932|cheap",
+  "2026-12-01|tw|3260|cheap",
+  "2026-12-01|tw|3587|cheap",
   "2026-11-27|tw|6291|cheap",
   "2026-11-27|tw|2441|cheap",
   "2026-11-27|tw|3135|cheap",
@@ -204,11 +207,6 @@
   "2026-11-06|us|CRH|cheap",
   "2026-11-06|us|DG|cheap",
   "2026-11-06|tw|3131|cheap",
-  "2026-11-06|tw|6739|cheap",
-  "2026-11-06|tw|6561|cheap",
-  "2026-11-05|us|WAL|cheap",
-  "2026-11-05|us|SAIA|cheap",
-  "2026-11-05|us|NVT|cheap",
-  "2026-11-05|us|IDCC|cheap"
+  "2026-11-06|tw|6739|cheap"
  ]
 }
