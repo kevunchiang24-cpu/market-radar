@@ -11,6 +11,16 @@
  ],
  "gap_hy": false,
  "sent": [
+  "2026-12-11|tw|5285|cheap",
+  "2026-12-11|tw|6937|cheap",
+  "2026-12-11|tw|2481|cheap",
+  "2026-12-11|tw|6196|cheap",
+  "2026-12-11|tw|2615|cheap",
+  "2026-12-11|tw|8103|cheap",
+  "2026-12-11|tw|3481|cheap",
+  "2026-12-11|tw|8271|cheap",
+  "2026-12-11|tw|3042|cheap",
+  "2026-12-11|tw|2327|cheap",
   "2026-12-10|us|NTNX|cheap",
   "2026-12-10|us|PYPL|cheap",
   "2026-12-10|us|CFG|cheap",
@@ -200,16 +210,6 @@
   "2026-11-17|us|IBM|cheap",
   "2026-11-17|us|G|cheap",
   "2026-11-17|us|ZBRA|cheap",
-  "2026-11-17|us|BXP|cheap",
-  "2026-11-17|us|IR|cheap",
-  "2026-11-17|us|UNH|cheap",
-  "2026-11-17|us|TEX|cheap",
-  "2026-11-17|us|CLX|cheap",
-  "2026-11-17|us|CELH|cheap",
-  "2026-11-17|us|ESNT|cheap",
-  "2026-11-17|tw|6265|cheap",
-  "2026-11-17|tw|7792|cheap",
-  "2026-11-17|tw|3570|cheap",
-  "2026-11-17|tw|2441|cheap"
+  "2026-11-17|us|BXP|cheap"
  ]
 }
