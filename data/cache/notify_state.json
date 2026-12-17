@@ -11,6 +11,7 @@
  ],
  "gap_hy": false,
  "sent": [
+  "2026-12-17|tw|^TWII|exp",
   "2026-12-16|us|AZO|cheap",
   "2026-12-16|us|NOC|cheap",
   "2026-12-16|us|HSY|cheap",
@@ -209,7 +210,6 @@
   "2026-11-23|us|TDG|cheap",
   "2026-11-20|us|NVDA|cheap",
   "2026-11-20|us|GS|cheap",
-  "2026-11-20|us|TWLO|cheap",
-  "2026-11-20|us|HPE|cheap"
+  "2026-11-20|us|TWLO|cheap"
  ]
 }
