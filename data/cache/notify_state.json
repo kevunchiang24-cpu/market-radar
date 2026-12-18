@@ -6,8 +6,7 @@
  "macro_on": false,
  "stage": "擴張後期",
  "below": [
-  "台股",
-  "美股"
+  "台股"
  ],
  "gap_hy": false,
  "sent": [
