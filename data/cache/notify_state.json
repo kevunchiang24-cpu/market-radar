@@ -10,6 +10,11 @@
  ],
  "gap_hy": false,
  "sent": [
+  "2026-12-28|us|INVH|cheap",
+  "2026-12-28|us|ONTO|cheap",
+  "2026-12-28|us|TXCP|cheap",
+  "2026-12-28|us|SIRI|cheap",
+  "2026-12-28|us|WYNN|cheap",
   "2026-12-28|tw|6505|cheap",
   "2026-12-28|tw|1476|cheap",
   "2026-12-28|tw|3265|cheap",
@@ -204,11 +209,6 @@
   "2026-11-27|tw|6291|cheap",
   "2026-11-27|tw|2441|cheap",
   "2026-11-27|tw|3135|cheap",
-  "2026-11-27|tw|1608|cheap",
-  "2026-11-26|tw|3289|cheap",
-  "2026-11-26|tw|5228|cheap",
-  "2026-11-26|tw|2615|cheap",
-  "2026-11-25|us|AMAT|cheap",
-  "2026-11-25|us|WING|cheap"
+  "2026-11-27|tw|1608|cheap"
  ]
 }
